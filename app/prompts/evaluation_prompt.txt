@@ -1,0 +1,1 @@
+Evaluate all ten defect categories against only the supplied original brief and image. Return visible evidence and distinguish uncertain observations from confirmed errors. A creative addition is not a defect unless it violates the brief or contains an unsupported claim. Do not use historical AI labels as ground truth.

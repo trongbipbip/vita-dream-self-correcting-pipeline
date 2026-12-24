@@ -1,0 +1,6 @@
+﻿.env
+.venv/
+.oauth_state.json
+connection_report.json
+__pycache__/
+*.py[cod]

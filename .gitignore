@@ -1,0 +1,13 @@
+.env
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pipeline.db
+images/original/*
+images/corrected/*
+!images/original/.gitkeep
+!images/corrected/.gitkeep
+results/*.xlsx
+results/benchmark_report.json
+.pytest_tmp/
